@@ -27,10 +27,11 @@
   <h2>The short version</h2>
   <ul>
     <li>Glowdate has zero ads, includes no ad networks, and does not track you across apps or websites.</li>
-    <li>Anonymous usage statistics (for example, how many quests get finished) are sent to PostHog to help improve the app. They never include your photos, captions, notes or name.</li>
+    <li>Anonymous usage statistics (for example, how many quests get finished) are sent to PostHog to help improve the app. They never include your photos, voice notes, drawings, letters, captions, notes or name.</li>
     <li>No account is required. Glowdate has no sign-up and no login.</li>
     <li>Your sprees, checklists, ratings, and Polaroid scrapbook photos stay stored locally on your device.</li>
     <li>Camera and Photo Library access is used only when you choose to snap or attach a photo.</li>
+    <li>Microphone access is used only when you choose to record a 5 second voice note for a quest. Voice notes stay on your iPhone.</li>
     <li>Optional AI sprees send your selected vibe and prompt text — not your identity and not your photos — to Google’s Gemini API to generate a checklist.</li>
     <li>Purchases are processed by Apple. Glowdate never sees or stores your payment card details.</li>
   </ul>
@@ -40,8 +41,8 @@
   <p>This website is a static set of pages. It does not set cookies, run analytics, or ask you to sign in.</p>
 
   <h2>Anonymous usage analytics</h2>
-  <p>Glowdate uses PostHog, a product analytics service, to count how the app is used so we can make it better. The app sends events such as: settings chosen (for example, free things only or going out), a spree started, a quest photo taken, a quest finished, a collage made (and whether it was the free 3-photo collage or the full one), and the upgrade button tapped. PostHog also receives basic technical details such as the app version, iOS version and device model.</p>
-  <p>These events are not linked to your name, email or any account, because Glowdate has no accounts. They never include your photos, photo captions, notes or the text of your quests. We do not use them to track you across other companies’ apps or websites, and we do not sell them. PostHog processes this data under its own <a href="https://posthog.com/privacy">privacy policy</a>.</p>
+  <p>Glowdate uses PostHog, a product analytics service, to count how the app is used so we can make it better. The app sends events such as: settings chosen (for example, free things only or going out), a spree started, a quest photo taken, a quest finished, a night video made, a collage made (and whether it was the free collage or the full one), and the upgrade button tapped. PostHog also receives basic technical details such as the app version, iOS version and device model.</p>
+  <p>These events are not linked to your name, email or any account, because Glowdate has no accounts. They never include your photos, voice notes, drawings, letters, photo captions, notes or the text of your quests. We do not use them to track you across other companies’ apps or websites, and we do not sell them. PostHog processes this data under its own <a href="https://posthog.com/privacy">privacy policy</a>.</p>
 
   <h2>No account, and what stays on your device</h2>
   <p>You can use Glowdate without creating an account. We do not ask for your name, email, contacts, or location, and we do not operate a Glowdate account system that stores your nights in the cloud.</p>
@@ -50,6 +51,8 @@
     <li>Sprees and checklists you start or create</li>
     <li>Ratings and progress you record</li>
     <li>Polaroid scrapbook photos and collage layouts</li>
+    <li>Voice notes, drawings and love letters you make for quests</li>
+    <li>Your night videos</li>
     <li>Settings stored by the app</li>
   </ul>
   <p>We do not keep a copy of that information on Glowdate servers. Deleting the app removes it from your device. Deleting the app does not cancel an Apple subscription; see the <a href="terms.html">Terms of Use</a> and <a href="support.html">Support</a>.</p>
@@ -59,9 +62,17 @@
   <p>Photos you add stay on your device with the rest of your spree. They are not uploaded to Glowdate, and they are not sent to the AI feature. A photo leaves your device only if you explicitly share it yourself with the iOS Share sheet, to a destination you choose.</p>
   <p>You can deny Camera or Photo Library access and keep using the rest of the checklist. You can change that choice later in the iOS Settings app, under Glowdate.</p>
 
+  <h2>Microphone and voice notes</h2>
+  <p>Some quests ask you to record a short voice note, up to 5 seconds. Glowdate asks for Microphone access only when you tap record on one of those quests, and it records only while that recording is running. The app does not listen in the background.</p>
+  <p>Voice notes are saved in Glowdate's own storage on your iPhone. They play back in your collage and, with Glowdate Pro, in your night video. They are not uploaded to Glowdate, not sent to PostHog, and not sent to the AI feature. A voice note leaves your device only if you share or save a night video yourself.</p>
+  <p>You can deny Microphone access and still finish voice note quests without a recording. You can change that choice later in the iOS Settings app, under Glowdate.</p>
+
+  <h2>Night video and saving to Photos</h2>
+  <p>At the end of a night, Glowdate can make a short video of your moments on your iPhone. If you tap save, Glowdate asks for permission to add the video or collage to your Photo Library, and it adds only what you asked it to save. If you tap share, the iOS Share sheet sends it only where you choose.</p>
+
   <h2>Optional AI spree generation</h2>
   <p>Custom AI sprees are optional. If you generate one, Glowdate sends the vibe preferences you select and the prompt text you enter to Google’s Gemini API. That request is used solely to generate the date checklist that comes back to the app.</p>
-  <p>The request does not include your photos, your scrapbook, your name, your contacts, your device advertising identifier, or a Glowdate account — there isn’t one. Do not put your own or anyone else’s personal identity into the prompt. Glowdate does not add it for you.</p>
+  <p>The request does not include your photos, your voice notes, your scrapbook, your name, your contacts, your device advertising identifier, or a Glowdate account — there isn’t one. Do not put your own or anyone else’s personal identity into the prompt. Glowdate does not add it for you.</p>
   <p>Google processes that request under its own terms. We do not sell the prompt, and we do not use it to track you across other apps or websites. See <a href="https://ai.google.dev/gemini-api/terms">Google’s Gemini API terms</a> and <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>. Google is required, under those terms, to protect the data it receives.</p>
 
   <h2>In-app purchases</h2>
